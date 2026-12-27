@@ -1,3 +1,5 @@
+[![GitProof: Cryptographically Sealed](https://gitproof.legendrail.com/badge.svg)](https://gitproof.legendrail.com)
+
 # pomotimer
 <a href="https://en.wikipedia.org/wiki/Pomodoro_Technique">Pomodoro Timer<br/>
 <img src="https://github.com/jgrant27/pomotimer/blob/master/ss.png" width="400">
